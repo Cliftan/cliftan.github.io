@@ -10,6 +10,15 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "SFU Meal Planner",
+      description:
+        "A website for students at SFU to plan their meals and track their nutrition",
+      tech: ["React", "HTML", "CSS", "JavaScript"],
+      github: "https://github.com/Cliftan/SFUMealMap",
+      demo: "",
+      image: "🍔",
+    },
+    {
       title: "SquadUp",
       description:
         "AI Powered Event Planner that suggests events based on your interests and location",
@@ -33,15 +42,6 @@ const Projects = () => {
       github: "", // No GitHub button
       demo: "poster", // Use poster modal
       image: "🎮",
-    },
-    {
-      title: "AI Consent Form Fairmont Obstetrics & Gynecology",
-      description:
-        "A website for patients at Fairmont Obstetrics & Gynecology to fill out a consent form",
-      tech: ["React", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/Fairmont-OBGYN/AI-Consent-Form",
-      demo: "",
-      image: "🚑",
     },
     {
       title: "Amazon Web Scraper",
