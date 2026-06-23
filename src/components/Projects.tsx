@@ -10,6 +10,15 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "Kanatype",
+      description:
+        "A typing game that helps users improve their typing speed and accuracy",
+      tech: ["React", "HTML", "CSS", "JavaScript"],
+      github: "https://cliftan.github.io/Kanatype/",
+      demo: "",
+      image: "⌨️",
+    },
+    {
       title: "SFU Meal Planner",
       description:
         "A website for students at SFU to plan their meals and track their nutrition",
