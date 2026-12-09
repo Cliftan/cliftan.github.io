@@ -19,6 +19,15 @@ const Projects = () => {
       image: "⚔️",
     },
     {
+      title: "LinkForge API",
+      description:
+        "Scalable URL shortener + analytics API with Postgres, Redis caching and rate limiting, Docker, and CI — 307 redirects and click analytics, live on Render free tier",
+      tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Render"],
+      github: "https://github.com/Cliftan/linkforge-api",
+      demo: "https://linkforge-api-28op.onrender.com",
+      image: "🔗",
+    },
+    {
       title: "Kanatype",
       description:
         "A typing game that helps users improve their typing speed and accuracy",
