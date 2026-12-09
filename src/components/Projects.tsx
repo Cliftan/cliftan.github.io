@@ -10,6 +10,15 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "TeamForge GO",
+      description:
+        "Full-stack Pokémon GO PvP team generator that builds meta teams from live PvPoke rankings for all 11 Daydream Destinations formats, with user accounts, saved teams, and a personal Pokémon box (CalcyIV CSV import) that syncs across devices",
+      tech: ["Python", "Flask", "SQLite", "Render"],
+      github: "https://github.com/Cliftan/pokemon-go-pvp-generator",
+      demo: "https://teamforgego.onrender.com",
+      image: "⚔️",
+    },
+    {
       title: "Kanatype",
       description:
         "A typing game that helps users improve their typing speed and accuracy",
