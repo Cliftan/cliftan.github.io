@@ -1,6 +1,39 @@
-# Portfolio Website 2026
+# Clifton Tan — Portfolio
 
-A modern, animated portfolio website built with React, TypeScript, and Framer Motion.
+My personal portfolio site, live at **[cliftan.github.io](https://cliftan.github.io/)**.
+
+A modern, animated single-page site built with React, TypeScript, and Framer Motion. I'm a Computing Science student at Simon Fraser University, and this is where I show the things I've built.
+
+## Featured Projects
+
+### [TeamForge GO](https://teamforgego.onrender.com) — Pokémon GO PvP Team Generator
+Full-stack team generator that builds meta teams from live PvPoke rankings for all 11 Daydream Destinations formats, with user accounts, saved teams, and a personal Pokémon box (CalcyIV CSV import) that syncs across devices. Also supports ABB / ABA / Budget styles, anchored teams built around one Pokémon, and reroll without a page refresh.
+- **Tech:** Python, Flask, SQLite, Render
+- **Code:** [github.com/Cliftan/pokemon-go-pvp-generator](https://github.com/Cliftan/pokemon-go-pvp-generator)
+
+### SquadUp
+AI-powered event planner that suggests events based on your interests and location.
+- **Tech:** React, Node.js, Gemini API, Ticketmaster API
+
+### AI in Competitive Play
+An adaptive AI combat bot built in Godot that combines real-time pathfinding and reinforcement learning to simulate competitive gameplay.
+- **Tech:** Godot, GDScript, Python, Reinforcement Learning, A* Search
+
+### Amazon Web Scraper
+A web scraper that scrapes Amazon search results and saves the data to an Excel file.
+- **Tech:** Python, BeautifulSoup, Pandas, Selenium
+
+### Kanatype
+A typing game that helps users improve their typing speed and accuracy.
+- **Tech:** React, HTML, CSS, JavaScript
+
+### SFU Meal Planner
+A website for students at SFU to plan their meals and track their nutrition.
+- **Tech:** React, HTML, CSS, JavaScript
+
+### Finance Manager
+A personal finance manager app that helps users track their expenses and income.
+- **Tech:** C++, SQLite
 
 ## Features
 
@@ -27,98 +60,48 @@ A modern, animated portfolio website built with React, TypeScript, and Framer Mo
 ### Prerequisites
 
 - Node.js (v18 or higher)
-- npm or yarn
+- npm
 
-### Installation
+### Run locally
 
-1. Clone the repository:
 ```bash
-git clone <your-repo-url>
-cd Website-2026
-```
-
-2. Install dependencies:
-```bash
+git clone https://github.com/Cliftan/cliftan.github.io.git
+cd cliftan.github.io
 npm install
-```
-
-3. Start the development server:
-```bash
 npm run dev
 ```
 
-4. Open your browser and navigate to `http://localhost:5173`
+Then open `http://localhost:5173`.
 
-### Build for Production
-
-```bash
-npm run build
-```
-
-The built files will be in the `dist` directory.
-
-### Preview Production Build
+### Build and deploy
 
 ```bash
-npm run preview
+npm run build    # output goes to dist/
+npm run deploy   # publishes dist/ to the gh-pages branch (this is what serves cliftan.github.io)
 ```
 
-## Customization
-
-### Update Personal Information
-
-1. **Hero Section** (`src/components/Hero.tsx`):
-   - Update social media links
-   - Modify the introduction text
-
-2. **About Section** (`src/components/About.tsx`):
-   - Update the about text
-   - Modify feature cards
-
-3. **Projects Section** (`src/components/Projects.tsx`):
-   - Replace with your actual projects
-   - Update GitHub and demo links
-
-4. **Skills Section** (`src/components/Skills.tsx`):
-   - Add/remove skills
-   - Adjust skill levels
-
-5. **Contact Section** (`src/components/Contact.tsx`):
-   - Update contact information
-   - Connect form to your backend/email service
-
-### Styling
-
-The project uses Tailwind CSS. You can customize colors, spacing, and other design tokens in `tailwind.config.js`.
+To edit the projects shown on the site, update the list in `src/components/Projects.tsx`.
 
 ## Project Structure
 
 ```
-Website-2026/
+cliftan.github.io/
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
+│   │   ├── Landing.tsx
 │   │   ├── About.tsx
 │   │   ├── Projects.tsx
-│   │   ├── Skills.tsx
 │   │   └── Contact.tsx
+│   ├── assets/
+│   │   ├── CMPT310_Poster.png
+│   │   └── Resume.pdf
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── index.css
-├── public/
 ├── index.html
 ├── package.json
 ├── tsconfig.json
 ├── tailwind.config.js
 └── vite.config.ts
 ```
-
-## License
-
-MIT License - feel free to use this project for your own portfolio!
-
-## Contact
-
-Feel free to reach out if you have any questions or suggestions!
-
