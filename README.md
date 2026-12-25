@@ -6,6 +6,13 @@ A modern, animated single-page site built with React, TypeScript, and Framer Mot
 
 ## Featured Projects
 
+### [Bias Beat](https://bias-beat-library.onrender.com) — K-Pop Rhythm Game + Beatmap Library
+K-pop-focused Windows rhythm game (Electron) with Quaver/osu!mania-style 4K/7K gameplay, a full beatmap editor, skin editor, and silent auto-updates via GitHub Releases, plus a companion beatmap library website (Flask + PostgreSQL on Render/Neon) with accounts, uploads, and song previews.
+- **Tech:** Electron, JavaScript, Flask, PostgreSQL, Render, GitHub Actions
+- **Code:** [github.com/Cliftan/bias-beat](https://github.com/Cliftan/bias-beat)
+- **Download:** [github.com/Cliftan/bias-beat/releases](https://github.com/Cliftan/bias-beat/releases)
+- **Library:** [bias-beat-library.onrender.com](https://bias-beat-library.onrender.com)
+
 ### [TeamForge GO](https://teamforgego.onrender.com) — Pokémon GO PvP Team Generator
 Full-stack team generator that builds meta teams from live PvPoke rankings for all 11 Daydream Destinations formats, with user accounts, saved teams, and a personal Pokémon box (CalcyIV CSV import) that syncs across devices. Also supports ABB / ABA / Budget styles, anchored teams built around one Pokémon, and reroll without a page refresh.
 - **Tech:** Python, Flask, SQLite, Render
@@ -94,6 +101,7 @@ cliftan.github.io/
 │   │   ├── Projects.tsx
 │   │   └── Contact.tsx
 │   ├── assets/
+│   │   ├── BiasBeat.jpg
 │   │   ├── CMPT310_Poster.png
 │   │   └── Resume.pdf
 │   ├── App.tsx

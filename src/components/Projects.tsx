@@ -3,12 +3,45 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { FaExternalLinkAlt, FaTimes, FaGithub } from "react-icons/fa";
 import Poster from "../assets/CMPT310_Poster.png";
+import BiasBeatShot from "../assets/BiasBeat.jpg";
 
 const Projects = () => {
   const [ref, inView] = useInView({ triggerOnce: false, threshold: 0.1 });
   const [modalOpen, setModalOpen] = useState(false);
 
-  const projects = [
+  type Project = {
+    title: string;
+    description: string;
+    tech: string[];
+    github?: string;
+    demo?: string;
+    demoLabel?: string;
+    image: string;
+    screenshot?: string;
+    screenshotAlt?: string;
+  };
+
+  const projects: Project[] = [
+    {
+      title: "Bias Beat",
+      description:
+        "K-pop-focused Windows rhythm game with Quaver/osu!mania-style 4K/7K gameplay, a full beatmap editor, skin editor, and silent auto-updates via GitHub Releases (download there) — plus a companion beatmap library website with accounts, uploads, and song previews",
+      tech: [
+        "Electron",
+        "JavaScript",
+        "Flask",
+        "PostgreSQL",
+        "Render",
+        "GitHub Actions",
+      ],
+      github: "https://github.com/Cliftan/bias-beat",
+      demo: "https://bias-beat-library.onrender.com",
+      demoLabel: "Beatmap Library",
+      image: "🎧",
+      screenshot: BiasBeatShot,
+      screenshotAlt:
+        "Bias Beat stage select screen showing the tutorial stages and song detail panel",
+    },
     {
       title: "TeamForge GO",
       description:
@@ -121,8 +154,18 @@ const Projects = () => {
               whileHover={{ y: -10, scale: 1.02 }}
               className="glass rounded-2xl overflow-hidden group"
             >
+              {project.screenshot && (
+                <img
+                  src={project.screenshot}
+                  alt={project.screenshotAlt ?? `${project.title} screenshot`}
+                  className="w-full h-52 object-cover object-top"
+                  loading="lazy"
+                />
+              )}
               <div className="p-8">
-                <div className="text-6xl mb-4">{project.image}</div>
+                {!project.screenshot && (
+                  <div className="text-6xl mb-4">{project.image}</div>
+                )}
                 <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
                 <p className="text-gray-400 mb-6">{project.description}</p>
                 <div className="flex flex-wrap gap-2 mb-6">
@@ -166,7 +209,8 @@ const Projects = () => {
                         rel="noopener noreferrer"
                         className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
                       >
-                        <FaExternalLinkAlt /> <span>Website</span>
+                        <FaExternalLinkAlt />{" "}
+                        <span>{project.demoLabel ?? "Website"}</span>
                       </a>
                     )
                   ) : null}
