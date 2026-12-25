@@ -1,7 +1,12 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { FaExternalLinkAlt, FaTimes, FaGithub } from "react-icons/fa";
+import {
+  FaDownload,
+  FaExternalLinkAlt,
+  FaTimes,
+  FaGithub,
+} from "react-icons/fa";
 import Poster from "../assets/CMPT310_Poster.png";
 import BiasBeatShot from "../assets/BiasBeat.jpg";
 
@@ -14,6 +19,7 @@ const Projects = () => {
     description: string;
     tech: string[];
     github?: string;
+    download?: string;
     demo?: string;
     demoLabel?: string;
     image: string;
@@ -25,7 +31,7 @@ const Projects = () => {
     {
       title: "Bias Beat",
       description:
-        "K-pop-focused Windows rhythm game with Quaver/osu!mania-style 4K/7K gameplay, a full beatmap editor, skin editor, and silent auto-updates via GitHub Releases (download there) — plus a companion beatmap library website with accounts, uploads, and song previews",
+        "K-pop-focused Windows rhythm game with Quaver/osu!mania-style 4K/7K gameplay, a full beatmap editor, skin editor, and silent auto-updates — plus a companion beatmap library website with accounts, uploads, and song previews",
       tech: [
         "Electron",
         "JavaScript",
@@ -34,7 +40,7 @@ const Projects = () => {
         "Render",
         "GitHub Actions",
       ],
-      github: "https://github.com/Cliftan/bias-beat",
+      download: "https://github.com/Cliftan/bias-beat/releases",
       demo: "https://bias-beat-library.onrender.com",
       demoLabel: "Beatmap Library",
       image: "🎧",
@@ -190,6 +196,17 @@ const Projects = () => {
                       className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
                     >
                       <FaGithub /> <span>Code</span>
+                    </a>
+                  )}
+
+                  {project.download && (
+                    <a
+                      href={project.download}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
+                    >
+                      <FaDownload /> <span>Download</span>
                     </a>
                   )}
 
