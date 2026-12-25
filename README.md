@@ -108,6 +108,9 @@ cliftan.github.io/
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── index.css
+├── public/
+│   ├── clifton-favicon.svg   # CT monogram site icon (+ png/ico/apple-touch variants)
+│   └── favicon.ico
 ├── index.html
 ├── package.json
 ├── tsconfig.json
