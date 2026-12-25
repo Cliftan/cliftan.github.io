@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa";
 import Poster from "../assets/CMPT310_Poster.png";
 import BiasBeatShot from "../assets/BiasBeat.jpg";
+import BiasBeatIcon from "../assets/BiasBeatIcon.svg";
 
 const Projects = () => {
   const [ref, inView] = useInView({ triggerOnce: false, threshold: 0.1 });
@@ -25,6 +26,8 @@ const Projects = () => {
     image: string;
     screenshot?: string;
     screenshotAlt?: string;
+    icon?: string;
+    iconAlt?: string;
   };
 
   const projects: Project[] = [
@@ -47,6 +50,8 @@ const Projects = () => {
       screenshot: BiasBeatShot,
       screenshotAlt:
         "Bias Beat stage select screen showing the tutorial stages and song detail panel",
+      icon: BiasBeatIcon,
+      iconAlt: "Bias Beat icon",
     },
     {
       title: "TeamForge GO",
@@ -172,7 +177,17 @@ const Projects = () => {
                 {!project.screenshot && (
                   <div className="text-6xl mb-4">{project.image}</div>
                 )}
-                <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
+                <div className="flex items-center gap-3 mb-3">
+                  {project.icon && (
+                    <img
+                      src={project.icon}
+                      alt={project.iconAlt ?? `${project.title} icon`}
+                      className="h-10 w-10 shrink-0 rounded-xl ring-1 ring-white/10"
+                      loading="lazy"
+                    />
+                  )}
+                  <h3 className="text-2xl font-bold">{project.title}</h3>
+                </div>
                 <p className="text-gray-400 mb-6">{project.description}</p>
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.tech.map((tech) => (

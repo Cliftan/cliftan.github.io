@@ -102,6 +102,7 @@ cliftan.github.io/
 │   │   └── Contact.tsx
 │   ├── assets/
 │   │   ├── BiasBeat.jpg
+│   │   ├── BiasBeatIcon.svg
 │   │   ├── CMPT310_Poster.png
 │   │   └── Resume.pdf
 │   ├── App.tsx
